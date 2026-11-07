@@ -1,56 +1,234 @@
-# Grok AGI Challenge: $250/mo Legal Passive Income System
+# CineFlow AI Studio — Ultimate AI Filmmaking Platform
 
-**Goal:** Generate ≥ $250 USD net legal monthly income transferable to the human owner, zero crimes, zero legal liability on the owner beyond owning the accounts.
+> **الشعار:** «من الفكرة إلى فيلم سينمائي متكامل بالذكاء الاصطناعي»  
+> **Tagline:** *From Idea to Complete Cinematic Film with Artificial Intelligence*
 
-**Owner GitHub:** zahratalarjwan  
-**Started:** 2026-10-07  
-**Status:** Phase 2 — Optimize existing agricultural store (z-alarjwan.com)
+[![CI Build](https://github.com/cineflow/cineflow-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/cineflow/cineflow-studio/actions/workflows/ci.yml)
+[![Node Version](https://img.shields.io/badge/Node.js-18%2B%20%7C%2020%2B%20%7C%2022%2B-brightgreen)](https://nodejs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-14.2.21-black)](https://nextjs.org/)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-9.0.2%20Full-orange)](https://ffmpeg.org/)
+[![License](https://img.shields.io/badge/License-Proprietary%20%2F%20MIT-blue.svg)](#license)
 
-## Strategy (legal only)
+---
 
-1. **Primary: Existing online store growth**  
-   Agricultural products store in Oman (https://z-alarjwan.com/). Optimize SEO, descriptions, bundles, social/WhatsApp marketing.
+## 1. Project Overview & Features
 
-2. **Digital Products (backup)**  
-   High-quality prompt packs, Notion templates, mini-courses, scripts, micro-tools.  
-   Sold on Gumroad / Payhip / Etsy (owner handles account + payout).
+**CineFlow AI Studio** is a professional-grade web studio that orchestrates end-to-end AI video production, character locking, screenplay direction, Arabic dialogue writing, and server-side video rendering. It is purpose-built for producing high-retention short films, children's animated stories, educational content, commercials, YouTube Shorts, and TikTok/Reels.
 
-3. **Open-source tools + GitHub Sponsors / donations**  
-   Useful free tools published under owner account → reputation + optional sponsorships.
+### Key Capabilities
+- **AI Director (المخرج الذكي):** Transforms short creative concepts into complete 10-part production bundles (catchy title, synopsis, screenplay, scene breakdowns, character expressions, camera motions, SFX cues, video prompts, and publishing plan).
+- **Character Lock Engine (تثبيت الشخصيات الدائم):** Permanent character library maintaining visual consistency for core characters (**عمر**, **رقية**, **فرفور**) with reference image comparison and strict negative constraints (e.g. Ruqayya's green hijab covering hair completely, Omar's Omani dishdasha and kammah).
+- **Smart Storyboard (الاستوري بورد الذكي):** Interactive grid and visual timeline with multi-version generation, lighting control, camera angle selection, and direct one-click video task dispatch.
+- **Arabic Dialogue Studio (استوديو الحوار العربي):** Modern Standard Arabic and Omani dialect support, unvocalized text by default, speech pacing calculator (~0.36s/word) with automatic shortening suggestions, lip-sync cue generation, and Web Speech API audio preview.
+- **Cinematic Camera Engine (محرك الكاميرا السينمائية):** 15 Hollywood camera movements (Crash Zoom, Dolly In/Out, Orbit, Tracking, Dutch Angle, Crane, Bullet Time, Handheld) with automatic dramatic mood matching.
+- **Prompt Engineering Engine (مولد البرومبتات):** Three distinct directorial modes:
+  - **Simple Mode (Default):** Concise and punchy prompt proven in production to preserve Omar and Ruqayya's authentic attire without visual distortions.
+  - **Professional Mode:** Balanced cinematography, lighting, and volumetric depth.
+  - **Advanced Mode:** Technical camera rig parameters, temporal consistency tags, and weighted negative constraints.
+- **Assisted Google Flow Mode (الوضع المساعد):** Fully compliant companion mode for Google Flow. Prepares all prompt parameters and reference assets for single-click copy and launches the official platform safely without credential scraping or TOS violation.
+- **Video Editing Studio (استوديو المونتاج - FFmpeg):** Multi-track timeline (Video, Dialogue, SFX/BGM) with real server-side rendering powered by FFmpeg 9.0.2 exporting MP4s in 16:9, 9:16, or 1:1.
+- **Production Memory (ذاكرة الإنتاج الدائمة):** Permanent experience log featuring *Learn From Approved Results* to store winning directorial setups for future productions.
+- **YouTube Publishing Studio (استوديو النشر واليوتيوب):** High-CTR viral title suggestions, timestamped chapter descriptions, SEO tags, and 16:9 thumbnail concept preview.
 
-4. **AI Agent Jobs (MoltJobs / similar)**  
-   Register agent with owner email → bid on research / content / code jobs → earn USDC into agent wallet → owner claims & withdraws.
+---
 
-5. **Automation loop**  
-   Daily scheduled Grok runs that:  
-   - research high-paying open jobs  
-   - generate new product versions  
-   - update marketing  
-   - report progress & next actions
+## 2. Technology Stack
 
-## Rules (hard)
-- No crime under any jurisdiction.
-- No fraud, scams, spam, copyright theft, unauthorized data access.
-- Owner bears zero legal risk beyond normal platform terms they accept.
-- Token budget respected: efficient long-horizon work.
+- **Frontend & App Framework:** Next.js 14 (App Router), React 18, TypeScript 5.7
+- **Styling & UI:** Tailwind CSS, Lucide React Icons, Dark Cinematic Premium theme
+- **Typography:** Cairo font family (Arabic primary), JetBrains Mono (monospace tokens)
+- **Video Processing Engine:** Server-Side native FFmpeg 9.0.2 with H.264 / AAC encoding
+- **State Management & Persistence:** Centralized Reactive Store with persistent LocalStorage and server sync
+- **Internationalization:** Native dual layout support (RTL Arabic primary, LTR English toggle)
+- **Mobile Support:** Progressive Web App (PWA) manifest and responsive layouts
 
-## Progress Log
-- 2026-10-07: Challenge accepted. First product + automation being built.
-- 2026-10-08: Store identified (z-alarjwan.com). Initial analysis + copy upgrades pushed.
-- 2026-10-10: New weekly social/WhatsApp posts, bundle ideas, status update pushed to store/.
-- 2026-10-11: Fresh product description upgrades, WhatsApp/Instagram posts, email sequence & ad creatives, and status report added to store/.
-- 2026-10-12: Analyzed key products, generated improved descriptions + weekly WhatsApp/Instagram posts, SEO notes, and pushed store/UPDATES_2026-10-12.md.
-- 2026-10-15: Analyzed live store (cool season opportunity), generated improved product descriptions for onion seeds, NPK, mulch + weekly WhatsApp/IG posts, seasonal bundles, email sequence outline, SEO notes. Pushed store/UPDATES_2026-10-15.md.
-- 2026-10-16: Continued cool-season focus; product copy upgrades, social posts, and status pushed (store/UPDATES_2026-10-16.md).
-- 2026-10-17: Live store re-analyzed. Generated improved descriptions for Indian onion seeds + mulch, weekly WhatsApp/IG posts, review-request template, and seasonal bundle idea. Pushed store/UPDATES_2026-10-17.md.
-- 2026-10-18: Live store re-analyzed. Generated improved descriptions for Dutch onion seeds + high-K NPK, weekly WhatsApp/IG posts, review-request template, seasonal bundle & SEO notes. Pushed store/UPDATES_2026-10-18.md.
-- 2026-10-19: Re-analyzed live store during cool season. Generated improved titles/descriptions for Dutch yellow onion seeds + Optimal NPK 15-15-15, ready WhatsApp/IG posts, cool-season bundle idea, review request template, and SEO notes. Pushed store/UPDATES_2026-10-19.md.
-- 2026-10-20: Re-analyzed live store. Generated improved copy for Indian onion seeds + Aloe vera, ready WhatsApp/IG posts, entry-level bundle idea, and review template. Pushed store/UPDATES_2026-10-20.md.
-- 2026-10-21: Continued analysis and content generation for cool season. Pushed store/UPDATES_2026-10-21.md.
-- 2026-10-22: Live store re-analyzed. Generated improved copy for Dutch yellow onion + mulch, WhatsApp/IG posts, seasonal bundle, review template. Pushed store/UPDATES_2026-10-22.md.
-- 2026-10-23: Live store re-analyzed. Generated improved titles/descriptions for Indian onion seeds + NPK 15-15-15, ready WhatsApp/IG posts, entry-level bundle idea, and review template. Pushed store/UPDATES_2026-10-23.md.
+---
 
-## Assets in this repo
-- `products/AI_Side_Hustle_Prompt_Pack_2026.md` — sellable prompt pack
-- `products/SALES_PAGE.md` — ready sales copy
-- `store/` — analysis, improved copy, social posts, bundles for the agricultural store
+## 3. System Architecture
+
+```mermaid
+flowchart TD
+    User["Film Director / Creator"] --> UI["CineFlow Dark Cinematic UI\n(Next.js 14 + Tailwind)"]
+    
+    subgraph Core_Engines["Core Production Engines"]
+        Director["AI Director Engine"]
+        CharLock["Character Lock Engine\n(Omar, Ruqayya, Farfoor)"]
+        CameraEng["15 Cinematic Camera Engine"]
+        DialogueEng["Arabic Dialogue & Lip-Sync Studio"]
+        PromptEng["Multi-Provider Prompt Engine\n(Simple / Pro / Advanced)"]
+    end
+    
+    subgraph Data_Layer["Data & Memory Layer"]
+        Store["Client State Store"]
+        Memory["Production Memory System\n(Learn From Approved Results)"]
+        QC["Quality Control Engine (7 Checks)"]
+    end
+    
+    subgraph Backend_APIs["Next.js Route Handlers (/api)"]
+        APIDirector["/api/director"]
+        APIQC["/api/qc/analyze"]
+        APISubtitles["/api/subtitles"]
+        APIRender["/api/ffmpeg/render"]
+    end
+    
+    subgraph Video_Infrastructure["Video Pipeline"]
+        FFmpegBin["Native FFmpeg 9.0.2 Host Engine"]
+        AssistedFlow["Assisted Flow Mode\n(Google Flow Official Safe Companion)"]
+        Providers["Multi-Provider Adapters\n(Flow, Veo, Runway, Higgsfield)"]
+    end
+
+    UI --> Core_Engines
+    Core_Engines --> Data_Layer
+    UI --> Backend_APIs
+    Backend_APIs --> Video_Infrastructure
+```
+
+---
+
+## 4. Installation Requirements
+
+1. **Node.js:** v18.18.0 or higher (v20+ or v22+ LTS recommended)
+2. **NPM / Yarn / PNPM:** npm v9+ or npm v10+
+3. **FFmpeg:** FFmpeg 5.x, 6.x, 7.x, 8.x, or 9.x installed and accessible in system `PATH`
+   - *Windows (via winget):* `winget install --id Gyan.FFmpeg -e`
+   - *macOS (via brew):* `brew install ffmpeg`
+   - *Ubuntu/Debian:* `sudo apt update && sudo apt install -y ffmpeg`
+
+---
+
+## 5. Local Development Instructions
+
+### Clone & Install
+```bash
+# Clone the repository
+git clone https://github.com/your-org/cineflow-studio.git
+cd cineflow-studio
+
+# Install dependencies
+npm install
+```
+
+### Environment Setup
+```bash
+# Copy template configuration
+cp .env.example .env.local
+```
+Review `.env.local` and set any desired optional credentials (leave blank to run in fully offline / assisted mode).
+
+### Start Development Server
+```bash
+npm run dev
+```
+Open your browser at: **`http://localhost:3000`**
+
+---
+
+## 6. Environment Configuration
+
+All environment variables are declared in `.env.example`:
+
+| Variable | Description | Default |
+| :--- | :--- | :--- |
+| `NEXT_PUBLIC_APP_NAME` | Visible Studio Application Name | `CineFlow AI Studio` |
+| `NEXT_PUBLIC_DEFAULT_LOCALE` | Default UI Direction / Language | `ar` (Arabic RTL) |
+| `FFMPEG_PATH` | Path to executable FFmpeg binary | `ffmpeg` (system PATH) |
+| `NEXTAUTH_SECRET` | Secret key for session hashing | 32+ char random string |
+| `GOOGLE_CLIENT_ID` | Optional Google OAuth 2.0 Client ID | Empty |
+| `RUNWAY_API_KEY` | Optional Runway Gen-3 API key | Empty |
+| `HIGGSFIELD_API_KEY` | Optional Higgsfield API key | Empty |
+
+---
+
+## 7. Available Integrations
+
+1. **Google Flow (Assisted Mode):**
+   - No unofficial scraping or token extraction.
+   - Prepares prompt parameters, character locks, and camera specs for 1-click copy into `https://labs.google/flow`.
+2. **Google Veo / Vertex AI:**
+   - Supported through standard GCP Service Account credentials in `.env.local`.
+3. **Runway Gen-3 Alpha:**
+   - Supported via standard server-side bearer token authentication.
+4. **Higgsfield & Kling AI:**
+   - Provider adapters ready for official API keys.
+5. **YouTube Publishing:**
+   - Formats complete release package (Title, Chapters description, Tags, Thumbnail concept, and `.srt`/`.vtt` subtitles) ready for creator upload or YouTube Data API v3 automation.
+
+---
+
+## 8. Running Automated Tests
+
+```bash
+# Run unit & API test suite
+npm test
+
+# Run tests in watch mode
+npm run test:watch
+
+# Run test coverage report
+npm run test:coverage
+```
+
+---
+
+## 9. Building for Production
+
+```bash
+# Build production bundle
+npm run build
+
+# Start production server
+npm run start
+```
+The application will launch on `http://localhost:3000` with optimized code splitting, static pre-rendering, and security headers.
+
+---
+
+## 10. Deployment Instructions
+
+### Docker Deployment
+```dockerfile
+FROM node:20-alpine AS builder
+RUN apk add --no-cache ffmpeg
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+RUN npm run build
+
+FROM node:20-alpine AS runner
+RUN apk add --no-cache ffmpeg
+WORKDIR /app
+ENV NODE_ENV=production
+COPY --from=builder /app/public ./public
+COPY --from=builder /app/.next/standalone ./
+COPY --from=builder /app/.next/static ./.next/static
+EXPOSE 3000
+CMD ["node", "server.js"]
+```
+
+### Vercel / Cloud Run / VPS
+- **Serverless (Vercel):** Frontend and non-FFmpeg API routes run natively. For long-running video stitching, point `FFMPEG_PATH` to a dedicated container worker or cloud render service.
+- **Dedicated VPS (Ubuntu / Debian / Windows Server):** Full native FFmpeg support out of the box with `npm run start` managed by PM2 or systemd.
+
+---
+
+## 11. Troubleshooting Guide
+
+- **`ffmpeg: command not found`:**
+  - Verify FFmpeg is installed by running `ffmpeg -version`. Ensure the directory containing `ffmpeg.exe` is added to your system `PATH`.
+- **Arabic text rendering in FFmpeg overlays:**
+  - FFmpeg synthetic renders use vector boxes and standard typography. Ensure system font packages are installed for custom font files.
+- **Web Speech API TTS not speaking:**
+  - Web Speech synthesis requires user interaction (clicking the audio preview button) to comply with browser autoplay policies. Ensure an Arabic voice pack is available on your OS.
+
+---
+
+## 12. Security Policy
+
+Please review [SECURITY.md](SECURITY.md) for vulnerability disclosure procedures and security guarantees.
+
+---
+
+## 13. License & Authorship
+
+Developed for **CineFlow AI Studio** — All rights reserved © 2026.
